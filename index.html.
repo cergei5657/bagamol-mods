@@ -1,1 +1,118 @@
-
+<!DOCTYPE html><html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BAGAMOL MODS</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:#090611;
+color:white;
+}
+header{
+padding:25px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#100a1d;
+border-bottom:1px solid #7135bd;
+}
+.logo{
+font-size:25px;
+font-weight:900;
+color:#c58aff;
+text-shadow:0 0 15px #a43cff;
+}
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+}
+.hero{
+text-align:center;
+padding:110px 20px;
+background:radial-gradient(circle,#35105c,#090611 70%);
+}
+.hero h1{
+font-size:55px;
+color:#d5a5ff;
+text-shadow:0 0 25px #9d38ff;
+}
+.hero p{color:#c4b5d5;font-size:18px}
+.button{
+display:inline-block;
+margin-top:20px;
+padding:15px 30px;
+border-radius:12px;
+background:#913cff;
+color:white;
+text-decoration:none;
+font-weight:bold;
+box-shadow:0 0 20px #913cff;
+}
+section{padding:55px 8%}
+h2{color:#c58aff}
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+gap:20px;
+}
+.card{
+background:#171023;
+border:1px solid #63329a;
+border-radius:18px;
+padding:25px;
+transition:.3s;
+}
+.card:hover{
+transform:translateY(-5px);
+box-shadow:0 0 20px #7834bb;
+}
+.card h3{color:#d3a4ff}
+footer{
+text-align:center;
+padding:30px;
+color:#8f829e;
+background:#100a1d;
+}
+</style>
+</head>
+<body><header>
+<div class="logo">👑 BAGAMOL MODS</div>
+<nav>
+<a href="#home">Главная</a>
+<a href="#mods">Моды</a>
+<a href="#about">О нас</a>
+</nav>
+</header><div class="hero" id="home">
+<h1>BAGAMOL MODS</h1>
+<p>Твоя коллекция лучших модификаций Minecraft</p>
+<a href="#mods" class="button">Смотреть моды</a>
+</div><section id="mods">
+<h2>🔥 Наши проекты</h2>
+<div class="cards">
+<div class="card">
+<h3>👑 Bagamol Optimizer</h3>
+<p>Оптимизация и улучшение производительности Minecraft.</p>
+<a href="#about" class="button">Подробнее</a>
+</div>
+<div class="card">
+<h3>💜 Bagamol Visual</h3>
+<p>Визуальные улучшения для Minecraft.</p>
+<a href="#about" class="button">Подробнее</a>
+</div>
+<div class="card">
+<h3>⚡ Другие моды</h3>
+<p>Новые проекты скоро появятся здесь.</p>
+<a href="#about" class="button">Скоро</a>
+</div>
+</div>
+</section><section id="about">
+<h2>О BAGAMOL MODS</h2>
+<p>Мы создаём модификации Minecraft с красивым дизайном и полезными функциями.</p>
+</section><footer>
+© 2026 BAGAMOL MODS | Все права защищены
+</footer></body>
+</html>
